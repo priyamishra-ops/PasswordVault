@@ -10,3 +10,9 @@ Features (planned):
 
 This repo is intentionally small and focused for learning and iteration.
 
+Quick start (demo only):
+
+- Create or point to a vault file path
+- Run `./pvault.py list` to see entries (likely empty)
+- Run `./pvault.py add <name> <user> <pass>` to add
+- Run `./pvault.py get <name>` to view details
