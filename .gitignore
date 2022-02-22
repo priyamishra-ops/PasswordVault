@@ -11,3 +11,6 @@ tmp
 *.sqlite
 *.local
 *.bak
+venv
+env/
+*.pyc
